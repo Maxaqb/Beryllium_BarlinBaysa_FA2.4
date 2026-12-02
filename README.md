@@ -1,4 +1,11 @@
 # Debug Buddy
+
+## Helpful Resources for New Users
+- [GitHub Skills](https://skills.github.com): free interactive lessons
+- [GitHub Docs: Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world): first steps
+- [Pro Git book](https://git-scm.com/book): free and thorough
+- [Learn Git Branching](https://learngitbranching.js.org): visual practice game
+
 A friendly guide for students who are new to GitHub or find it hard to use
 - **What:** Simple explanations and tips for using Git and GitHub
 - **Why:** Many students get confused by commits, branches, and problems with merging, and give up soon
